@@ -1,47 +1,100 @@
-# Laravel 13 CMS Starter Pack
+# 🚀 BlockPress CMS (Laravel 13 + Inertia + React)
 
-Proyek ini adalah starter pack Laravel 13 untuk membangun sistem CMS (Content Management System) dengan fitur-fitur seperti WordPress, termasuk RBAC (Role-Based Access Control), Post, Categories, dan Taxonomies. Dapat digunakan sebagai alternatif WordPress untuk proyek-proyek custom seperti website ticketing, undangan pernikahan, top up game, atau aplikasi web lainnya yang memerlukan fitur CMS yang dapat dikustomisasi sesuai kebutuhan.
+A modern **Laravel 13 CMS Starter Pack + Block-Based Page Builder System** inspired by WordPress Gutenberg and Webflow.
 
-## Fitur Utama
+This project combines a traditional CMS architecture (Posts, Categories, RBAC) with a **modern block-based editor system**, making it suitable for building:
 
-- **RBAC**: Sistem kontrol akses berbasis peran untuk mengelola pengguna dan izin.
-- **Post Management**: Buat, edit, dan kelola postingan seperti artikel atau konten dinamis.
-- **Categories dan Taxonomies**: Organisasi konten dengan kategori dan taksonomi fleksibel, mirip WordPress.
-- **Customizable**: Mudah dikustomisasi untuk berbagai jenis aplikasi web.
+- SaaS CMS platforms
+- Ticketing systems
+- E-commerce content pages
+- Landing page builders
+- Wedding invitation websites
+- Game top-up platforms
+- Custom web applications
 
-## Teknologi yang Digunakan
+---
 
-- **Laravel 13**: Framework PHP untuk backend.
-- **Inertia.js**: Untuk integrasi seamless antara backend dan frontend.
-- **React.js**: Untuk antarmuka pengguna yang interaktif.
+## 🌐 Overview
 
-## Instalasi
+BlockPress is designed as a **headless-ready, extensible CMS** where content is no longer stored as HTML, but as structured **block trees**.
 
-1. Clone repositori ini.
-2. Jalankan `composer install` untuk menginstal dependensi PHP.
-3. Jalankan `npm install` untuk menginstal dependensi JavaScript.
-4. Konfigurasi file `.env` dengan pengaturan database dan lainnya.
-5. Jalankan `php artisan migrate` untuk migrasi database.
-6. Jalankan `php artisan db:seed` untuk sample data.
-7. Jalankan `php artisan storage:link` untuk membuat symbolic link storage.
-8. Jalankan `npm run dev` untuk development server frontend.
-9. Jalankan `php artisan serve` untuk menjalankan aplikasi.
+Instead of editing rich text, everything is built using reusable blocks.
 
-## Penggunaan
+---
 
-Sesuaikan fitur sesuai kebutuhan aplikasi Anda. Lihat dokumentasi Laravel dan Inertia.js untuk detail lebih lanjut.
+## ✨ Key Features
 
-### Demo Login
+### 🧱 Block-Based Page Builder
 
-Untuk demo, gunakan kredensial berikut:
+- Drag & drop editor (powered by `dnd-kit`)
+- Nested block structure (tree system)
+- Real-time editing canvas
+- Sidebar block library
+- Block inspector (property editor)
 
-- **Email**: jamal.apriadi@gmail.com
-- **Password**: Laravel13
+Supported blocks:
 
-## Kontribusi
+- Text
+- Paragraph
+- Heading
+- Image
+- Button
+- List
+- Quote
+- Code
 
-Kontribusi terbuka. Silakan buat pull request atau issue untuk perbaikan dan fitur baru.
+Fully extensible → custom block types can be added easily.
 
-## Lisensi
+---
 
-Proyek ini menggunakan lisensi MIT.
+### 🧠 Modern Content Architecture
+
+- Posts separated from Blocks (normalized relational design)
+- Recursive parent-child block structure
+- JSON-based props & styles per block
+- Translation-ready (`block_translations`)
+- Order-based drag & drop system
+
+---
+
+### 🗂️ CMS Features (Like WordPress)
+
+- Post Management (Create / Edit / Delete)
+- Draft / Publish / Trash system
+- Soft delete (recycle bin support)
+- Slug auto-generation
+- Featured image (meta system)
+- Category & Tag system (Taxonomy-based)
+
+---
+
+### 🔐 RBAC (Role-Based Access Control)
+
+- Admin / Editor / Author roles
+- Permission-based access system
+- Secure dashboard control
+
+---
+
+### ⚡ Backend (Laravel 13)
+
+- Clean Service Layer Architecture (`PostService`)
+- Transaction-safe operations
+- Recursive block storage engine
+- Taxonomy relationship system
+- Meta system for flexible content extension
+
+---
+
+### 🎨 Frontend (React + Inertia.js)
+
+- Inertia.js SPA-like experience
+- React-based block editor
+- TailwindCSS UI system
+- Live preview editing
+- Sidebar + Canvas + Inspector layout
+- Dynamic block rendering system
+
+---
+
+## 🧩 Architecture Overview
